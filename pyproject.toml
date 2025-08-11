@@ -4,7 +4,7 @@ build-backend = "setuptools.build_meta"
 
 [project]
 name = "PySide6-stubs"
-version = "6.7.3.0.2"
+version = "6.7.3.0.3"
 authors = [
     {name = "Philippe Fremy", email = "phil.fremy@free.fr"},
     {name = "joegnis", email = "joegnis_gh@fastmail.com"}
